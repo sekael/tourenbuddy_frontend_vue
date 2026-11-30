@@ -31,6 +31,8 @@ npm install
 
 ### 2. Start local Supabase stack
 
+The backend is now managed inside `sekael/tourenbuddy-native`.
+
 ```bash
 supabase start
 ```

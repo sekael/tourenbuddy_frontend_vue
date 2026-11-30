@@ -1,5 +1,9 @@
 # Environment & CI/CD
 
+CI/CD is managed through `sekael/tourenbuddy-native` repository.
+
+The information below is OUTDATED as of 30.11.2026!
+
 ## CI
 
 - **PR checks** (`analyze-and-test.yml`): lint → locale parity → type-check → test type-check (non-blocking) → vitest. Database pgTAP suites and the Worker's tests are NOT run in CI — run them locally (see `testing.md`).
